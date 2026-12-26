@@ -1,0 +1,3 @@
+59686fc1b8c1d7ddc2af8a358d34114fba9431e068908218f93e1e281750b469  android/novaeduc.apk
+ed0a7f1342852d8baf2aba898ece74d42af45e51d6284e686b1cf52598d5aded  android/novaeduc.aab
+25d7affb69d457247422ccb87d4bbe9c4fb143eb4685954728ad95cf6f8bca93  macos/novaeduc.dmg
