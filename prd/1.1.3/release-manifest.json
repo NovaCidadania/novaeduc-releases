@@ -24,6 +24,10 @@
     "source": {
       "path": "source/novaeduc-prd-source-1.1.3.tar.gz",
       "sha256": "e4f68afafdb75df3e7067a4c44270e81c8b4c6ce5507037ff5b3f0b51178e4da"
+    },
+    "macos_bundle": {
+      "path": "macos/novaeduc.dmg",
+      "sha256": "29e12222c1458fb8fb14550a20e107abbc6b8b282786d49ac85210130bdda60b"
     }
   }
 }
