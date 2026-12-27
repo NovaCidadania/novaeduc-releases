@@ -16,6 +16,12 @@ Gerado automaticamente a partir de
 
 ---
 
+## Manual do Usuário
+
+PDF e Word em [`manual/`](manual/README.md). Versão on-line: <https://inovacidadania.com.br/manual/>.
+
+---
+
 ## Estrutura de diretórios
 
 ```
