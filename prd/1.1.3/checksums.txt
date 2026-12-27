@@ -3,3 +3,4 @@ b24e6791c53c4f96b35967b9a6fa1c301d1240c9784c7671bafa290cb1ad5e4a  android/novaed
 2245d98796f5ca77f4d04a2683ec5f44944349d0ea56616f5e516b30343ff004  linux/novaeduc.bin
 e4f68afafdb75df3e7067a4c44270e81c8b4c6ce5507037ff5b3f0b51178e4da  source/novaeduc-prd-source-1.1.3.tar.gz
 29e12222c1458fb8fb14550a20e107abbc6b8b282786d49ac85210130bdda60b  macos/novaeduc.dmg
+043a04b3ab1fc4b1d035fac773561840f34f83fd578a7dda1c62b67e47b13c54  windows/novaeduc-prd-windows-1.1.3.zip
